@@ -8,6 +8,7 @@
 ### Interview guide
 
 ### 5x Why
+![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/5x%20Whys.jpg)
 
 ### System Mapping
 
