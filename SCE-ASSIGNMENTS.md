@@ -27,6 +27,7 @@
 ## 4. TRANSFORM
 
 ### Value proposition canvas
+![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/Value%20Proposition%20Canvas.jpg)
 
 ### How might we...
 ![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/How%20Might%20We.jpg)
