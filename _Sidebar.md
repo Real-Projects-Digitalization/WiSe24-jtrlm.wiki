@@ -26,7 +26,7 @@
 
 -[[7. Sprint 1]]
 
--[[]8. Sprint 2]]
+-[[8. Sprint 2]]
 
 -[[9. Business model canvas]]
 
