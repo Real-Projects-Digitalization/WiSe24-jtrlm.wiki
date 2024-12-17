@@ -6,7 +6,7 @@
 
 ## 3. DISCOVER & EXPLORE
 ### Interview guide
-
+![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/Interview%20Questions%20(1).jpg)
 ### 5x Why
 ![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/5x%20Whys.jpg)
 
