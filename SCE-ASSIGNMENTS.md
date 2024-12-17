@@ -20,6 +20,17 @@
 
 ## 5. CREATE
 
+### Brainstorming rules
+
+### Crazy 8
+
+### Ciao, how, now, wow
+
+### Storyboard
+
+### TAM SAM SOM
+
+### Impact business model canvas
 
 ## 6. IMPLEMENT 
 
