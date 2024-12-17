@@ -20,7 +20,7 @@
 
 ### -[[9. Business model canvas]]
 
-### -[[GitHub page]]
+### -[GitHub page](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm)]]
 
 ### -[[PowerPoint]]
 
