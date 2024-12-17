@@ -6,9 +6,9 @@ Welcome to our SafePath wiki
 
 - [[Research]]
 
-- [[systems mapping]]
+- [[Systems mapping]]
 
-- [[value proposition canvas]]
+- [[Value proposition canvas]]
 
 - [[Storyboard]]
 
