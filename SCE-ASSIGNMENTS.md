@@ -39,6 +39,7 @@
 ![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/Brainstorm.png)
 
 ### Crazy 8
+![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/Crazy%208.jpg)
 
 ### Ciao, how, now, wow
 
