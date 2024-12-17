@@ -4,3 +4,5 @@
 4. TRANSFORM
 5. CREATE
 6. IMPLEMENT 
+
+![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/JTRLM%20Team%20Canvas.png)
