@@ -48,6 +48,7 @@
 ![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/Storyboard.jpg)
 
 ### TAM SAM SOM
+![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/TAM%20SAM%20SOM.jpg)
 
 ### Impact business model canvas
 ![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/Business%20Model%20Canvas.png)
