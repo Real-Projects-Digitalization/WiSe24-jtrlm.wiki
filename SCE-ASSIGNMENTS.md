@@ -50,6 +50,7 @@
 ### TAM SAM SOM
 
 ### Impact business model canvas
+![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/Business%20Model%20Canvas.png)
 
 ## 6. IMPLEMENT 
 
