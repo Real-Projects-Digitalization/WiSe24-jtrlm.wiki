@@ -15,7 +15,7 @@
 ### Value proposition canvas
 
 ### How might we...
-
+![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/How%20Might%20We.jpg)
 
 
 ## 5. CREATE
