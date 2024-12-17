@@ -1,4 +1,4 @@
 # WIKI
 - [[Home]]
-- [[TEAM CANVAS]]
+- [[Team canvas]]
 ***
