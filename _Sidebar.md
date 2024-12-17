@@ -1,3 +1,3 @@
-** WIKI **
+**WIKI**
 - [[Home]]
 - [[TEAM CANVAS]]
