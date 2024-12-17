@@ -1,10 +1,17 @@
 ## 1. INTRODUCTION
+
+
 ## 2. START
+
 ### Ikigai
-![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/JTRLM%20Team%20Canvas.png)
+![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/Ikigai.jpg)
+
 ## Team Canvas
+![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/JTRLM%20Team%20Canvas.png)
+
 
 ## 3. DISCOVER & EXPLORE
+
 ### Interview guide
 ![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/Interview%20Questions%20(1).jpg)
 ![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/Interview%20Questions%20(2).jpg)
