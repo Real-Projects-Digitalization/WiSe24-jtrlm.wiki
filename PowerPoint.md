@@ -1,1 +1,1 @@
-![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/SafePath.pdf)
+[https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/SafePath.pdf](here)
