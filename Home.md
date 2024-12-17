@@ -1,1 +1,3 @@
-Welcome to the ss22-jtrlm wiki!
+Welcome to our SafePath wiki
+
+[[TEAM CANVAS]]
