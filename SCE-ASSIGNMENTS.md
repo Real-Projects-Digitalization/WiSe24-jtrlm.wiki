@@ -21,7 +21,7 @@
 ## 5. CREATE
 
 ### Brainstorming rules
-
+![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/Brainstorm.png)
 ### Crazy 8
 
 ### Ciao, how, now, wow
