@@ -6,22 +6,21 @@ Welcome to our SafePath wiki
 
 - [[Research]]
 
-systems mapping 
+- [[systems mapping]]
 
-value proposition canvas
+- [[value proposition canvas]]
 
-[[Storyboard]]
+- [[Storyboard]]
 
-[[Prototype]]
+- [[Prototype]]
 
-[[Sprint 1]]
+- [[Sprint 1]]
 
-[[Sprint 2]] 
+- [[Sprint 2]] 
 
-[[Business model canvas]]
+- [[Business model canvas]]
 
-[[Team]]
-
+- [[Team]]
 
 - [GitHub page](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm)
 
