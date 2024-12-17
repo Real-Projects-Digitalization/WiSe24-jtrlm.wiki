@@ -23,6 +23,7 @@
 
 ### Brainstorming rules
 ![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/Brainstorm.png)
+![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/Interview%20Questions%20(2).jpg)
 ### Crazy 8
 
 ### Ciao, how, now, wow
