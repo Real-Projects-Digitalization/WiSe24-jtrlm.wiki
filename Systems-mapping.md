@@ -1,1 +1,1 @@
-https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/Systems%20Mapping.jpg
+![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/Systems%20Mapping.jpg)
