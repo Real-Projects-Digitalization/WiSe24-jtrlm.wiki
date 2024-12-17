@@ -1,1 +1,1 @@
-a
+![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/Value%20Proposition%20Canvas.jpg)
