@@ -1,3 +1,3 @@
-[[Primary research]]
+## Primary research
 
-[[Secondary research]]
+## Secondary research
