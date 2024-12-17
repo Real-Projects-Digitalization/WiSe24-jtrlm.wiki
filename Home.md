@@ -1,32 +1,27 @@
 Welcome to our SafePath wiki
 
 ---
- - [[Team canvas]]
 
 - [[Problem statement]]
 
 - [[Research]]
 
-- [Who are we?](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm)
-
-
 systems mapping 
 
 value proposition canvas
 
-the development of your idea and prototype
+[[Storyboard]]
 
-storyboard
+[[Prototype]]
 
-prototype page:
-a link to your prototype
+[[Sprint 1]]
 
-instructions on how-to run your prototype
+[[Sprint 2]] 
 
-sprint 1 page to show how you started developing your prototype
+[[Business model canvas]]
 
-sprint 2 page where you collected feedback and improved your prototype
+[[Team]]
 
-your (impact) business model canvas
-show your proof of business case and explain the rational for each element
+
+- [GitHub page](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm)
 
