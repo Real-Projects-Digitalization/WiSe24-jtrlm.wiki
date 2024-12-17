@@ -42,8 +42,10 @@
 ![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/Crazy%208.jpg)
 
 ### Ciao, how, now, wow
+![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/Ciao%20How%20Wow%20Now.jpg)
 
 ### Storyboard
+![](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm/blob/main/Storyboard.jpg)
 
 ### TAM SAM SOM
 
