@@ -1,3 +1,5 @@
+![SP Logo](https://github.com/user-attachments/assets/a6df99e8-e743-42a4-91e2-2007148c5cb7)
+
 # **SafePath – _Explore Freely, Stay Connected_**
 ### In today’s world, child safety solutions often fall short - smartphones introduce risks like excessive screen time, online exposure, and dependency. Parents are left feeling unsure and vulnerable, searching for a better way to keep their kids safe. That’s why we created SafePath, a smart wearable designed to keep families connected and secure without compromising independence. By combining real-time tracking with customisable SafeZones and no screen reliance for children, SafePath offers a safer, smarter solution for parents and kids.
 
