@@ -18,8 +18,8 @@
 ---
 ## [[4.) Prototype]]
 ### [[4.2) Idea vs. Prototype]]
-### [[4.3) SafePath App]]
-### [[4.4) SafePath Wearable]]
+### [[4.3) SafePath Wearable]]
+### [[4.4) SafePath App]]
 ### [[4.5) Sprint 1]]
 ### [[4.6) Sprint 2]]
 ---
