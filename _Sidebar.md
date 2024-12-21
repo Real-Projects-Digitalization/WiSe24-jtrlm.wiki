@@ -44,5 +44,5 @@
 ---
 ## [[8.) Our Team]]
 ---
-### [Read Me](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm)
+## [Read Me](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm)
 
