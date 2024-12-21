@@ -35,6 +35,25 @@
 ### [[5.2) Final Presentation]]
 ### [[5.3) Bibliography]]
 ---
+## [[6.) SCE Academy]] 
+### [[6.1) Start]] 
+### [[Ikigai]] 
+### [[Team Canvas]] 
+### [[6.2) Discover & Explore]] 
+### [[Interview]] 
+### [[5x Why]] 
+### [[Systems Mapping]]
+### [[6.3) Transform]]
+### [[Value Proposition Canvas]] 
+### [[How Might We]] 
+### [[6.4) Create]]
+### [[Brainstorming Rules]] 
+### [[Crazy 8]] 
+### [[Ciao How Now Wow]] 
+### [[Storyboard]]
+### [[News Report]] 
+### [[TAM SAM SOM]]
+### [[Method Impact Business Model]]
 
 
 
