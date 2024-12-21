@@ -1,8 +1,15 @@
-# WIKI
+# SafePath WIKI
 
-### -[[Home]]
+## [[1.SafePath]]
+### [[1.1) Mission Statement]]
+### [[1.2) Team Canvas]]
 
-### -[[1. Problem Statement]]
+## [[2.) Problem Uncovered]]
+### [[2.1) Problem Statement]]
+### [[2.2) Brainstorming 
+### [[2.3) Primary & Secondary Research]]
+### [[2.4) Value Proposition Canvas]]
+### [[2.5) Systems Mapping]]
 
 ### -[[2. Research]]
 
