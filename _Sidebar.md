@@ -22,7 +22,7 @@
 ### [[4.4) Sprint 2]]
 ### [[4.5) SafePath Wearable]]
 ### [[4.6) SafePath App]]
-### [[4.6) SafePath App]]
+### [[4.7) Business Model Canvas]]
 ---
 ## [[5.) Turning Our Vision into Reality]]
 ### [[5.1) Marketing Strategy]]
