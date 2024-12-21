@@ -1,4 +1,4 @@
-# SafePath WIKI
+# SafePath Wiki
 ---
 ## [[1.) SafePath]]
 ### [[1.1) Mission Statement]]
@@ -37,8 +37,8 @@
 ---
 ## [[6.) SCE Academy]] 
 ### [[6.1) Start]] 
-### [[Ikigai]] 
-### [[Team Canvas]] 
+* ### [[Ikigai]] 
+* ### [[Team Canvas]] 
 ### [[6.2) Discover & Explore]] 
 ### [[Interview]] 
 ### [[5x Why]] 
