@@ -29,8 +29,8 @@
 ### [[5.2) Marketing Strategy]]
 ### [[5.3) Revenue Model]]
 ### [[5.4) TAM SAM SOM]]
-### [[5.5) Roadmap]]
-### [[5.6) Future Plans]]
+### [[5.5) Competitors]]
+### [[5.6) Roadmap]]
 ---
 ## [[6.) Pitch & Final Presentation]]
 ### [[6.1) Pitch]]
