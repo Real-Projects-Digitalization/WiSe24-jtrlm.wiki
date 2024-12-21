@@ -10,27 +10,33 @@
 ### [[2.3) Primary & Secondary Research]]
 ### [[2.4) Value Proposition Canvas]]
 ### [[2.5) Systems Mapping]]
+---
+## [[3.) Our Bold Solution]]
+### [[3.1) Empathy Map]]
+### [[3.2) Storyboard]]
+### [[3.3) Solution]]
+---
+## [[4.) Prototype]]
+### [[4.2) Idea vs. Prototype]]
+### [[4.3) SafePath App]]
+### [[4.4) SafePath Wearable]]
+### [[4.5) Sprint 1]]
+### [[4.6) Sprint 2]]
+---
+## [[4.) Turning Our Vision into Reality]]
+### [[4.1) Marketing Strategy]]
+### [[4.2) Revenue Model]]
+### [[4.3) TAM SAM SOM]]
+### [[4.4) Roadmap
+### [[4.5) Future Plans
+---
+## [[5.) Pitch & Final Presentation]]
+### [[5.1) Pitch]]
+### [[5.2) Final Presentation]]
+### [[5.3) Bibliography]]
+---
 
-### -[[2. Research]]
 
-### -[[3. Systems mapping]]
-
-### -[[4. Value proposition canvas]]
-
-### -[[5. Idea and prototype]]
-
-### -[[6. Storyboard]]
-
-### -[[7. Sprint 1]]
-
-### -[[8. Sprint 2]]
-
-### -[[9. Business model canvas]]
 
 ### -[GitHub page](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm)
 
-### -[[PowerPoint]]
-
-### -[[SCE ASSIGNMENTS]]
-
-### -[[Team]]
