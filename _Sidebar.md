@@ -27,8 +27,8 @@
 ### [[4.1) Marketing Strategy]]
 ### [[4.2) Revenue Model]]
 ### [[4.3) TAM SAM SOM]]
-### [[4.4) Roadmap
-### [[4.5) Future Plans
+### [[4.4) Roadmap]]
+### [[4.5) Future Plans]]
 ---
 ## [[5.) Pitch & Final Presentation]]
 ### [[5.1) Pitch]]
