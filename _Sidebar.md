@@ -14,6 +14,7 @@
 ## [[3.) Our Bold Solution]]
 ### [[3.1) Empathy Map]]
 ### [[3.2) Storyboard]]
+### [[3.3) SafePath - Smarter, Safer Solution]]
 ---
 ## [[4.) Prototype]]
 ### [[4.2) Idea vs. Prototype]]
