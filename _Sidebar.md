@@ -40,22 +40,22 @@
 * ### [[Ikigai]] 
 * ### [[Team Canvas]] 
 ### [[6.2) Discover & Explore]] 
-### [[Interview]] 
-### [[5x Why]] 
-### [[Systems Mapping]]
+* ### [[Interview]] 
+* ### [[5x Why]] 
+* ### [[Systems Mapping]]
 ### [[6.3) Transform]]
-### [[Value Proposition Canvas]] 
-### [[How Might We]] 
+* ### [[Value Proposition Canvas]] 
+* ### [[How Might We]] 
 ### [[6.4) Create]]
-### [[Brainstorming Rules]] 
-### [[Crazy 8]] 
-### [[Ciao How Now Wow]] 
-### [[Storyboard]]
-### [[News Report]] 
-### [[TAM SAM SOM]]
-### [[Method Impact Business Model]]
-
-
-
+* ### [[Brainstorming Rules]] 
+* ### [[Crazy 8]] 
+* ### [[Ciao How Now Wow]] 
+* ### [[Storyboard]]
+* ### [[News Report]] 
+* ### [[TAM SAM SOM]]
+* ### [[Method Impact Business Model]]
+---
+## [[7.) Our Team]]
+---
 ### -[GitHub page](https://github.com/Real-Projects-Digitalization/WiSe24-jtrlm)
 
