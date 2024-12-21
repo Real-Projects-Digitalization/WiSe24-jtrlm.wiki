@@ -1,6 +1,6 @@
 # SafePath Wiki
 ---
-## [[1.) SafePath]]
+## [[1.) Welcome to the SafePath Wiki!]]
 ### [[1.1) Mission Statement]]
 ### [[1.2) Team Canvas]]
 ---
