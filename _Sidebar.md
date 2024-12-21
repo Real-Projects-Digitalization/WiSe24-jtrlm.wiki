@@ -14,7 +14,6 @@
 ## [[3.) Our Bold Solution]]
 ### [[3.1) Empathy Map]]
 ### [[3.2) Storyboard]]
-### [[3.3) Solution]]
 ---
 ## [[4.) Prototype]]
 ### [[4.2) Idea vs. Prototype]]
@@ -25,11 +24,12 @@
 ### [[4.7) Business Model Canvas]]
 ---
 ## [[5.) Turning Our Vision into Reality]]
-### [[5.1) Marketing Strategy]]
-### [[5.2) Revenue Model]]
-### [[5.3) TAM SAM SOM]]
-### [[5.4) Roadmap]]
-### [[5.5) Future Plans]]
+### [[5.1) Target Group]]
+### [[5.2) Marketing Strategy]]
+### [[5.3) Revenue Model]]
+### [[5.4) TAM SAM SOM]]
+### [[5.5) Roadmap]]
+### [[5.6) Future Plans]]
 ---
 ## [[6.) Pitch & Final Presentation]]
 ### [[6.1) Pitch]]
