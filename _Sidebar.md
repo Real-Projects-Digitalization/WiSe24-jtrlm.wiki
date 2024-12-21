@@ -17,12 +17,12 @@
 ### [[3.3) SafePath - Smarter, Safer Solution]]
 ---
 ## [[4.) Prototype]]
-### [[4.2) Idea vs. Prototype]]
-### [[4.3) Sprint 1]]
-### [[4.4) Sprint 2]]
-### [[4.5) SafePath Wearable]]
-### [[4.6) SafePath App]]
-### [[4.7) Business Model Canvas]]
+### [[4.1) Sprint 1]]
+### [[4.2) Sprint 2]]
+### [[4.3) Idea vs. Prototype]]
+### [[4.4) SafePath Wearable]]
+### [[4.5) SafePath App]]
+### [[4.6) Business Model Canvas]]
 ---
 ## [[5.) Turning Our Vision into Reality]]
 ### [[5.1) Target Group]]
