@@ -38,10 +38,10 @@
 > #### [[6.3) Bibliography]]
 ---
 ## [[7.) SCE Academy]] 
-> ### [[7.1) Start]] 
-> ### [[7.2) Discover & Explore]] 
-> ### [[7.3) Transform]]
-> ### [[7.4) Create]]
+> #### [[7.1) Start]] 
+> #### [[7.2) Discover & Explore]] 
+> #### [[7.3) Transform]]
+> #### [[7.4) Create]]
 ---
 ## [[8.) Our Team]]
 ---
